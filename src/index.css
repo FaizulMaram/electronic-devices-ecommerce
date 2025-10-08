@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@theme {
+  --color-primary: #f42c37;
+  --color-secondary: #9333ea;
+  --color-brandYellow: #fdc62e;
+  --brand-blue: #1376f4;
+  --color-brandGreen: #2dcc6f;
+  --brand-white: #eeeeee;
+  /* Font */
+  --font-sans: "Inter", sans-serif;
+  --font-heading: "Poppins", sans-serif;
+}
+:root {
+  padding: 1rem;
+}
+.p {
+  padding: 1rem;
+}
